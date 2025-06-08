@@ -4,11 +4,20 @@
 - Python
 - FastAPI
 - Uvicorn
-<!-- Vê sobre o sqlalchemy que talvez a gente vá usar!  -->
 
-**Descrição :**  <!--Descrever aqui como que nós vamos inplementar isso no projeto -->
+**Descrição :** 
 
-**Objetivo :** <!-- Falar qual o objetivo dessas inplementações -->
+Dentro das tecnologias utilizadas no projeto, o python é uma linguagem de programação fácil e de alto nível.  No desenvolvimento web, Python é amplamente utilizado no backend, ou seja, na parte lógica e funcional dos sistemas, lidando com o processamento de dados, comunicação com bancos de dados, regras de negócio e integração com APIs. Tornando uma linguagem ótima para aplicações seguras na web.
+
+Já a FastAPI é um framework moderno e rápido para a construção de APIs com Python, baseado nos padrões do OpenAPI e JSON Schema. Ele é conhecido por sua alta performance, facilidade de uso e suporte nativo a validação de dados, documentação automática de endpoints e tipagem estática com Python. É uma ótima opção para desenvolver aplicações web com o python. 
+
+Como também o Uvicorn, que é um servidor ASGI (Asynchronous Server Gateway Interface) leve e de alta performance, projetado para rodar aplicações web assíncronas, como as desenvolvidas com FastAPI. Ele é eficiente no gerenciamento de múltiplas requisições simultâneas e é ideal para aplicações modernas baseadas em Python que utilizam operações assíncronas para melhor desempenho.
+
+
+**Objetivo :** 
+
+O principal objetivo do Estoque Fácil é desenvolver um sistema simples, rápido e eficaz que possa facilitar o uso de um gerenciamento de estoque de amplas formas, podendo atender uma grande gama de empresas e públicos. O sistema visa oferecer uma solução prática para controlar a entrada, saída e quantidade de produtos em estoque, garantindo maior organização, redução de perdas e apoio na tomada de decisões estratégicas. Além disso, busca-se automatizar tarefas rotineiras de uma forma  mais eficaz.
+
 
 ## 2. Descrição Detalhada do Projeto
 ### O que é o projeto? 
@@ -22,8 +31,25 @@ Em suma, a implementação de um sistema como este nos leva a redução de custo
 
 
 ### 2.1 Funcionalidades Principais
-- **Funcionalidade 01** : XXXX
-- **Funcionalidade 02** : XXXX
-- **Funcionalidade 03** : XXXX
-- **Funcionalidade 04** : XXXX
-- **Funcionalidade 05** : XXXX
+- **Funcionalidade 01** : Gerenciamento de Usuários
+
+ Permite criar, listar, atualizar e deletar usuários do sistema, com base no nome. Essa funcionalidade é essencial para controlar quem pode utilizar ou gerenciar o sistema de estoque.
+
+- **Funcionalidade 02** : Gerenciamento de Categorias
+
+Permite o cadastro, consulta, atualização e remoção de categorias de produtos. As categorias ajudam na organização do estoque, agrupando produtos com características semelhantes.
+
+- **Funcionalidade 03** : Gerenciamento de Produtos
+ 
+ Oferece funcionalidades para cadastrar, listar, editar e excluir produtos no estoque. Isso garante o controle sobre quais itens estão disponíveis, facilitando o monitoramento de entrada e saída.
+
+- **Funcionalidade 04** :  Gerenciamento de Fornecedores
+
+Permite manter um registro dos fornecedores, incluindo criação, listagem, edição e remoção. Isso ajuda a empresa a manter controle sobre quem fornece os produtos armazenados.
+
+### 2.2 Arquitetura do Código
+    main/
+    ├── main.py            # Ponto de entrada (inicialização)
+    ├── models.py          # Modelos com Pydantic
+
+## 3. Etapas de Entrega (Cronograma Detalhado)
