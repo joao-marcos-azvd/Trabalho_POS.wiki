@@ -1,6 +1,6 @@
 # Documentação do Projeto: Estoque Fácil
 ## 1. Visão Geral
-**Técnologias utilizadas :**
+**Tecnologias utilizadas :**
 - Python
 - FastAPI
 - Uvicorn
@@ -53,3 +53,19 @@ Permite manter um registro dos fornecedores, incluindo criação, listagem, edi�
     ├── models.py          # Modelos com Pydantic
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
+### Etapa 01: Definição do escopo do projeto
+Traçamos os limites do que o sistema fará ou não, listando as funcionalidades essenciais, como registro de entradas e saídas, além das demais, como edição de dados, de modo a garantir que o sistema atenda às necessidades reais. 
+
+### Etapa 02: Definição dos modelos UML
+Desenvolveu-se os modelos UML do projeto. Diagrama de classe descreve a estrutura estática do sistema, mostrando objetos, seus atributos e como se relacionam. Diagrama de caso de uso foca na interação entre o usuário e o sistema. Diagrama de atividade ilustra o fluxo de trabalho ou o processo de execução. Por fim, o diagrama de sequência detalha a ordem e a interação das mensagens entre os objetos em um cenário específico.
+
+### Etapa 03: Definição de modelo de banco de dados
+Para construir nosso sistema de gerenciamento de estoque, definimos a estrutura do banco de dados. Estabelecemos tabelas fundamentais: tb_categorias e tb_fornecedores para organizar informações básicas. tb_produtos relaciona os itens às categorias e fornecedores. Adicionamos tb_usuarios para controle de acesso e, para um sistema mais completo, tb_movimentacoes para registrar todas as entradas e saídas.
+
+**Observação**: *A definição do banco foi feita na branche Test do nosso repositório no GitHub.*
+
+### Etapa 04: Implementação dos endpoints
+Na primeira parte da implementação dos endpoints do nosso sistema, definimos rotas claras para cada funcionalidade, como /produtos para listar itens ou /produtos/{pro_nome} para atualizar seus dados. Usamos métodos HTTP (GET para buscar, POST para criar, PUT para atualizar, DELETE para remover) para cada interação. 
+
+### Etapa 05: Testes e melhorias
+Realização de testes unitários em cada parte do código (funções de cadastro, baixa, etc.) para assegurar que funcionem individualmente. Em seguida, vêm os testes de integração, verificando se as diferentes partes do sistema se comunicam corretamente, por exemplo, se o cadastro de um produto reflete na movimentação de estoque. A partir da análise de desempenho, caso necessário, haverá a implementação de melhorias.
